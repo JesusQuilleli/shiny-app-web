@@ -2,7 +2,7 @@
 
 Aplicación web interactiva desarrollada en **R Shiny** con diseño moderno (**`bslib` / Bootstrap 5**) y visualizaciones estadísticas de alta precisión (**`ggplot2`**), orientada a facilitar la evaluación de pruebas de hipótesis y traducir resultados estadísticos en decisiones claras y fundamentadas.
 
-> **Enlace público en shinyapps.io:** *(Pendiente de despliegue — se actualizará al completar la publicación en shinyapps.io)*
+> **Aplicación en vivo (shinyapps.io):** [https://jquilelli-iunav.shinyapps.io/statdecide/](https://jquilelli-iunav.shinyapps.io/statdecide/)
 
 ---
 
@@ -71,8 +71,9 @@ rsconnect::setAccountInfo(
 ```r
 rsconnect::deployApp(
   appDir   = ".",
-  appName  = "statdecide-pruebas-hipotesis",
-  appTitle = "StatDecide — Asistente de Pruebas de Hipótesis"
+  appFiles = c("app.R"),
+  appName  = "statdecide",
+  appTitle = "StatDecide - Asistente de Pruebas de Hipotesis"
 )
 ```
 
