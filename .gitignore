@@ -1,0 +1,14 @@
+# Archivos temporales y de sesión de R / RStudio
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Carpeta de despliegue y credenciales de shinyapps.io
+rsconnect/
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
